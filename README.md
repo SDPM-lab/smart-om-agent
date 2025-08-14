@@ -2,7 +2,7 @@
 **Smart O&M Agent** is a system log anomaly detection framework that combines Large Language Model(LLM) and Retrieval-Augmented Generation(RAG). It can understand complex log semantics and detect high-density log anomalies, and can determine the current system status through the system log window.
 
 ## Workflow
-<image src="https://raw.githubusercontent.com/SDPM-lab/smart-om-agent/refs/heads/master/docs/images/workflow.png" alt="workflow.png">
+<image src="https://raw.githubusercontent.com/SDPM-lab/smart-om-agent/refs/heads/main/docs/images/workflow.png" alt="workflow.png">
 
 
 ## Experiment Results
@@ -37,7 +37,7 @@ Benchmark datasets used in the experiments.
 
 ## Using Our Code
 ### Class UML Diagram
-<image src="https://raw.githubusercontent.com/SDPM-lab/smart-om-agent/refs/heads/master/docs/uml/class/smart-om-agent.png" alt="smart-om-agent.png">
+<image src="https://raw.githubusercontent.com/SDPM-lab/smart-om-agent/refs/heads/main/docs/uml/class/smart-om-agent.png" alt="smart-om-agent.png">
 
 ### 1. Setup
 - Python: 3.12.11
